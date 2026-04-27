@@ -1,0 +1,244 @@
+{
+  "name": "delayed_pop",
+  "description": "Extracted from 41, track 10, segment 1",
+  "anim_duration_us": 750000,
+  "y_offset": 0.3413999472154525,
+  "keyframe_groups": [
+    {
+      "id": "8A18A82C-4944-4DA9-903A-52D3FA6B6776",
+      "keyframe_list": [
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "305BFC8F-B520-43BF-88EC-A6D3B054C4E5",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 100000,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "03AC9E15-180A-426E-9CED-8E94DD98B26A",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 750000,
+          "values": [
+            0.0
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionX"
+    },
+    {
+      "id": "3855D229-F3D4-4205-A06F-BB35007A4877",
+      "keyframe_list": [
+        {
+          "curveType": "FreeCurveIn",
+          "graphID": "",
+          "id": "12E6AB1E-9FFF-488A-8994-BB7015752261",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 240000.0,
+            "y": 0.006251422250316052
+          },
+          "string_value": "",
+          "time_offset": 100000,
+          "values": [
+            -0.7902964338390226
+          ]
+        },
+        {
+          "curveType": "FreeCurveOut",
+          "graphID": "",
+          "id": "E7B803D9-95E6-4A2D-ABB4-DC7A5276F5E5",
+          "left_control": {
+            "x": -494914.0,
+            "y": 0.020839443742098715
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 750000,
+          "values": [
+            -0.44889648662357007
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionY"
+    },
+    {
+      "id": "F5D72E66-1622-4B39-844C-A7C411ECB676",
+      "keyframe_list": [
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "E01C83FE-FBFC-4546-AEF1-EBC31D087CA6",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 100000,
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "CC4BE138-B46A-4F3A-9EAF-994A34BEC84F",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 750000,
+          "values": [
+            1.0
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeScaleX"
+    },
+    {
+      "id": "A0100879-C7E5-4915-A92E-9B91386D1D04",
+      "keyframe_list": [
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "294E5AC5-117D-444A-8D67-FDA6777AB3D5",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 100000,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "0D0C1A43-B04D-4698-9430-5F5C32402E36",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 750000,
+          "values": [
+            0.0
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeRotation"
+    },
+    {
+      "id": "C2BDA4C9-CBDA-4428-92C4-D44310A4F7B0",
+      "keyframe_list": [
+        {
+          "curveType": "FreeCurveIn",
+          "graphID": "",
+          "id": "22974B39-BA8D-4E0B-BD7A-33A79FBC6B69",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 103999.0,
+            "y": 0.04
+          },
+          "string_value": "",
+          "time_offset": 100000,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "curveType": "FreeCurveOut",
+          "graphID": "",
+          "id": "570FA796-54CD-49FF-BBD3-AD887ED97000",
+          "left_control": {
+            "x": -494914.0,
+            "y": -0.050000000000000044
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 750000,
+          "values": [
+            1.0
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeGlobalAlpha"
+    }
+  ],
+  "entrance_animation_id": "6923135604519604737",
+  "entrance_animation_name": "Blur",
+  "entrance_animation_duration": 183333,
+  "entrance_animation_path": "/Users/nft_sharedservices/Library/Containers/com.lemon.lvoverseas/Data/Movies/CapCut/User Data/Cache/effect/6923135604519604737/a5f4d3998c0648ec65c03251506bd0a0",
+  "shadow": {
+    "distance": 10.022321701049805,
+    "angle": -70.0,
+    "alpha": 0.31904762983322144,
+    "diffuse": 0.0469370037317276,
+    "color": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "font_size": 21.0,
+  "letter_spacing": -0.05,
+  "line_spacing": -0.22999999999999998,
+  "line_max_width": 0.82,
+  "alignment": 1,
+  "y_spacing": 0.08004843538888973
+}

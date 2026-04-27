@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "capcut-mcp"
+version = "0.1.0"
+description = "MCP server for programmatic CapCut caption injection"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0",
+    "pydantic>=2.0",
+    "orjson>=3.9",
+    "deepdiff>=7.0",
+]
+
+[project.optional-dependencies]
+whisper = ["openai-whisper>=20231117"]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+capcut-mcp = "capcut_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/capcut_mcp"]

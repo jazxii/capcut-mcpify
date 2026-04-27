@@ -1,0 +1,190 @@
+{
+  "name": "smooth_pop",
+  "description": "Extracted from 41, track 6, segment 0",
+  "anim_duration_us": 666666,
+  "y_offset": 0.3217531500998474,
+  "keyframe_groups": [
+    {
+      "id": "1DDB8CC5-759D-4E9D-BF46-B5BFF217A2F1",
+      "keyframe_list": [
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "49CE8F9A-1175-4BE5-AE08-6CC55D1E19CD",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 0,
+          "values": [
+            0.0
+          ]
+        },
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "E7D44552-DBBD-43CF-99C6-6D062BD63E90",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 666666,
+          "values": [
+            0.0
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionX"
+    },
+    {
+      "id": "80FD4EB7-BFA4-4BE6-8F1F-4BAB9B4802B7",
+      "keyframe_list": [
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "2EBCBF38-1B2A-4581-A8C2-22E3B4FA38EA",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 0,
+          "values": [
+            -0.7611551858890742
+          ]
+        },
+        {
+          "curveType": "FreeCurveOut",
+          "graphID": "",
+          "id": "8703B609-E93B-4F00-94C0-338A93D84BD8",
+          "left_control": {
+            "x": -494914.0,
+            "y": 0.020839443742098715
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 666666,
+          "values": [
+            -0.43940203578922676
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionY"
+    },
+    {
+      "id": "8DFEDDD5-F673-4684-BBE0-FEBBE9FBFE45",
+      "keyframe_list": [
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "1A295254-AB96-4F33-81B9-86D837869DEB",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 666666,
+          "values": [
+            1.0
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeScaleX"
+    },
+    {
+      "id": "50EFC781-0C88-4CD4-854C-FA5B006CADB1",
+      "keyframe_list": [
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "E1796E62-CD87-4528-9206-62FD666601C2",
+          "left_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 666666,
+          "values": [
+            0.0
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeRotation"
+    },
+    {
+      "id": "C8CA5B53-0126-41BF-8076-3FECDAF3C6EA",
+      "keyframe_list": [
+        {
+          "curveType": "Line",
+          "graphID": "",
+          "id": "4F06A173-9BBC-45B6-B0C9-3AF4683922BE",
+          "left_control": {
+            "x": -494914.0,
+            "y": -0.050000000000000044
+          },
+          "right_control": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "string_value": "",
+          "time_offset": 666666,
+          "values": [
+            1.0
+          ]
+        }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeGlobalAlpha"
+    }
+  ],
+  "entrance_animation_id": "6923135604519604737",
+  "entrance_animation_name": "Blur",
+  "entrance_animation_duration": 500000,
+  "entrance_animation_path": "/Users/nft_sharedservices/Library/Containers/com.lemon.lvoverseas/Data/Movies/CapCut/User Data/Cache/effect/6923135604519604737/a5f4d3998c0648ec65c03251506bd0a0",
+  "shadow": {
+    "distance": 10.0706844329834,
+    "angle": -70.0,
+    "alpha": 0.310360848903656,
+    "diffuse": 0.04482576996088028,
+    "color": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "font_size": 22.0,
+  "letter_spacing": -0.05,
+  "line_spacing": 0.02,
+  "line_max_width": 0.82,
+  "alignment": 1,
+  "y_spacing": 0.08004843538888973
+}
